@@ -1,3 +1,8 @@
+Unreleased
+----------
+- Added `Keys::timeout` and `Keys::interval` getters
+
+
 0.1.3
 -----
 - Removed requirement that `K: Copy` from `Keys`

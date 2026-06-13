@@ -1,4 +1,4 @@
-// Copyright (C) 2025 Daniel Mueller <deso@posteo.net>
+// Copyright (C) 2025-2026 Daniel Mueller <deso@posteo.net>
 // SPDX-License-Identifier: (Apache-2.0 OR MIT)
 
 //! Functionality for working with key repetitions.
@@ -335,6 +335,18 @@ where
   #[inline]
   pub fn clear(&mut self) {
     self.pressed.clear()
+  }
+
+  /// Retrieve the object's initial repeat "timeout".
+  #[inline]
+  pub fn timeout(&self) -> Duration {
+    self.timeout
+  }
+
+  /// Retrieve the object's repeat interval.
+  #[inline]
+  pub fn interval(&self) -> Duration {
+    self.interval
   }
 }
 
