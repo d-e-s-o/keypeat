@@ -1,5 +1,5 @@
-Unreleased
-----------
+0.1.4
+-----
 - Added `Keys::timeout` and `Keys::interval` getters
 
 
