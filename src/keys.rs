@@ -240,7 +240,12 @@ where
   /// Create a new [`Keys`] object using `timeout` as the initial
   /// timeout after which pressed keys transition into auto-repeat mode
   /// at interval `interval`.
+  ///
+  /// # Panics
+  /// This constructor panics if `interval` is zero.
   pub fn new(timeout: Duration, interval: Duration) -> Self {
+    assert_ne!(interval, Duration::ZERO);
+
     Self {
       timeout,
       interval,

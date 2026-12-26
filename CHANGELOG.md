@@ -1,3 +1,8 @@
+Unreleased
+----------
+- Panic on zero-length `interval` being passed to `Key::new()`
+
+
 0.1.4
 -----
 - Added `Keys::timeout` and `Keys::interval` getters
