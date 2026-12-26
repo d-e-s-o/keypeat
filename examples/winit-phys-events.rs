@@ -1,4 +1,4 @@
-// Copyright (C) 2025 Daniel Mueller <deso@posteo.net>
+// Copyright (C) 2025-2026 Daniel Mueller <deso@posteo.net>
 // SPDX-License-Identifier: (Apache-2.0 OR MIT)
 
 //! An example illustrating usage of `keypeat` in conjunction with
@@ -168,7 +168,7 @@ fn main() -> ExitCode {
 
   println!("Custom key auto-repeat is in effect");
   println!("Press and hold one or more keys to see key repeat behavior.");
-  println!("Restart with --slow or --fast to active different timing settings");
+  println!("Restart with --slow or --fast to activate different timing settings");
   println!("Press Esc to exit");
 
   let () = enable_echo(false);
