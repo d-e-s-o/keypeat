@@ -1,6 +1,6 @@
-Unreleased
-----------
-- Panic on zero-length `interval` being passed to `Key::new()`
+0.1.5
+-----
+- Panic on zero-length `interval` being passed to `Keys::new()`
 
 
 0.1.4
